@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tujuan Web Pembelajaran</title>
+
+    <style>
+        /* ================= GLOBAL ================= */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        /* ================= HEADER ================= */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f2f2f2;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            gap: 20px;
+        }
+.navbar a {
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #005c99;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            height: 300px;
+            background: url("FOTO_HERO.jpeg") center/cover no-repeat;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(241, 244, 245);
+            text-shadow: 2px 2px 5px rgb(0, 0, 0);
+            font-size: 36px;
+            overflow: hidden;
+        }
+
+        /* overlay gelap agar teks tetap terlihat */
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.45);
+            top: 0;
+            left: 0;
+        }
+
+        .hero {
+    position: relative;
+    background: url('SMAN15.jpeg') center/cover no-repeat; /* Ganti sesuai nama file */
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+        .hero h1:hover {
+            transform: scale(1.08);
+            color: #00eaff;
+            text-shadow: 3px 3px 8px black;
+        }
+
+        /* ================= BOX TUJUAN ================= */
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border: 1px solid #ddd;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: 0.3s ease-in-out;
+        }
+
+        /* Hover untuk setiap BOX */
+        .box:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+            border-color: #0008ff;
+        }
+
+        .box h2 {
+            margin-bottom: 10px;
+        }
+
+        /* ================= VIDEO SECTION ================= */
+        .video-section {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .video-section iframe {
+            width: 90%;
+            max-width: 700px;
+            height: 400px;
+            border-radius: 10px;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: rgb(240, 240, 240);
+            color: black;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .hero {
+                font-size: 28px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div>
+    <!-- HEADER -->
+    <header class="header">
+        <img src="15 Garut.jpeg" class="logo">
+        <h1 class="title">WEB PEMBELAJARAN</h1>
+
+        <nav class="navbar">
+            <a href="index.html">Beranda</a>
+            <a href="profil_sekolah.html">Profil Sekolah</a>
+            <a href="tujuan_web.html">Tujuan Web</a>
+            <a href="profil_pembuat.html">Profil Pembuat</a>
+            <a href="kelas_evaluasi.html">Kelas & Evaluasi</a>
+            <a href="materi-kuis.html">Materi & Kuis</a>
+            <a href="sosial-media.html">Sosial Media</a>
+        </nav>
+    </header>
+</div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Tujuan Web Pembelajaran</h1>
+    </section>
+
+    <!-- CONTENT -->
+    <div class="container">
+
+        <div class="box">
+            <h2>Tujuan Web Pembelajaran</h2>
+            <p>• Menyediakan akses pembelajaran secara mandiri bagi siswa.</p>
+            <p>• Membantu siswa memahami materi secara lebih cepat dan efisien.</p>
+            <p>• Memberikan fitur lengkap seperti materi, kuis, dan evaluasi.</p>
+        </div>
+
+        <div class="box">
+            <h2>Tujuan Video Pembelajaran</h2>
+            <p>• Menjelaskan materi lebih jelas melalui visual.</p>
+            <p>• Membantu siswa memahami konsep yang sulit.</p>
+            <p>• Menjadi media alternatif belajar selain teks.</p>
+        </div>
+
+        <div class="box">
+            <h2>Tujuan Materi Pembelajaran</h2>
+            <p>• Menyediakan sumber belajar lengkap untuk semua kelas.</p>
+            <p>• Memberikan materi terstruktur dari dasar hingga tingkat lanjut.</p>
+            <p>• Menjadi referensi utama siswa untuk memahami pelajaran.</p>
+        </div>
+
+        <!-- VIDEO -->
+        <section class="video-section">
+            <h2>Video Pembelajaran</h2>
+            <iframe src="https://www.youtube.com/embed/jvypMdJzT_c?si=zysDQY0p3UAhESLG" allowfullscreen></iframe>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Web Pembelajaran PAI & Budi Pekerti – SMAN 15 Garut
+    </footer>
+
+</body>
+
+</html>

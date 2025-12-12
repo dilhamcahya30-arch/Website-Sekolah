@@ -1,0 +1,167 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* ================= HEADER & NAVBAR ================= */
+.header {
+    background: grey;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    left: 15px;
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.title {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navbar {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.navbar a {
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    background: aqua;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+/* ================= HERO ================= */
+/* .hero {
+    background: url("SMAN15.jpeg") center/cover no-repeat;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    font-size: 36px;
+} */
+
+/* ================= SECTION CONTENT ================= */
+.content {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.kelas-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    width: 280px;
+    text-align: left;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* ================= KUIS ================= */
+.kuis-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.kuis-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.kuis-card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.kuis-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.btn-kuis {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #005bbb;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-kuis:hover {
+    background: grey;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: grey;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .kuis-card {
+        width: 80%;
+    }
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil-Pembuat</title>
+
+<style>
+
+/* ------ STYLE UTAMA ------ */
+/* ===== GLOBAL ===== */
+  .header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f6f0f0;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            /* background: #005c99; */
+            padding: 10px;
+            gap: 20px;
+        }
+
+        .navbar a {
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #005c99;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* ===== HERO ===== */
+.hero {
+    background-image: url("SMAN15.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero h1 {
+    z-index: 2;
+    font-size: 38px;
+}
+
+/* ===== FOTO ANGGOTA ===== */
+.photo-title {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.photo-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.member {
+    text-align: center;
+    transition: 0.3s;
+}
+
+.member img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+.member:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 8px 18px rgb(6, 229, 84);
+}
+
+.member:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: rgb(12, 12, 254);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+</style>
+
+</head>
+<body>
+
+      <header class="header">
+            <img src="15 Garut.jpeg" class="logo">
+            <h1 class="title">WEB PEMBELAJARAN</h1>
+            <nav class="navbar">
+                <a href="index.html" class="text-dark">Beranda</a>
+                <a href="profil_sekolah.html" class="text-dark">Profil Sekolah</a>
+                <a href="tujuan_web.html" class="text-dark">Tujuan Web</a>
+                <a href="profil_pembuat.html" class="text-dark">Profil Pembuat</a>
+                <a href="kelas_evaluasi.html" class="text-dark">Kelas & Evaluasi</a>
+                <a href="materi_kuis.html" class="text-dark">Materi & Kuis</a>
+                <a href="sosial_media.html" class="text-dark">Sosial Media</a>
+            </nav>
+        </header>
+
+
+<section class="hero">
+    <h1>Profil Pembuat Web</h1>
+</section>
+
+<section>
+    <div class="photo-title">Foto Anggota Kelompok</div>
+
+    <div class="photo-row">
+
+        <div class="member">
+            <img src="dina.jpeg" alt="Foto Dina">
+            <h3>Dina <br>NIM: 2557201073029 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+        <div class="member">
+            <img src="haykal.jpeg" alt="Foto Haikal">
+            <h3>Haykal Ihsan Abdurahman <br>NIM: 25572013018 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+        <div class="member">
+            <img src="dhilham...jpeg" alt="Foto Dhilham">
+            <h3>Dhilham Cahya Nugraha <br>NIM: 25572013020 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+        <div class="member">
+            <img src="rizki m.jpeg" alt="Foto rizki">
+            <h3>Rizki Mochamad Fadil <br>NIM: 2557201073020 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+        <div class="member">
+            <img src="salma.jpeg" alt="Foto salma">
+            <h3>Salma Safitri <br>NIM: 2557201073007 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+        <div class="member">
+            <img src="mitsyla.jpeg" alt="Foto Mitsyla">
+            <h3>Mitsyla Nur Afdilah <br>NIM: 2557201073023 <br>Prodi: Sistem Informasi 1C</h3>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 Web Pembelajaran PAI & Budi Pekerti SMAN 15 Garut
+</footer>
+
+</body>
+</html>

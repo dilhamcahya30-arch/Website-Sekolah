@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sosial Media - Web Pembelajaran</title>
+
+<style>
+
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+
+    .header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f2f2f2;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            /* background: #005c99; */
+            padding: 10px;
+            gap: 20px;
+        }
+
+        .navbar a {
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #005c99;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* ================= HERO ================= */
+.hero {
+    background: url("SMAN15.jpeg") center/cover no-repeat;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* ================= SOSIAL MEDIA SECTION ================= */
+.sosmed-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.sosmed-section h2 {
+    font-size: 28px;
+    color: #0c3b8e;
+    margin-bottom: 20px;
+}
+
+.sosmed-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* IKON SOSIAL MEDIA */
+.sosmed-icon img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.sosmed-icon img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(47, 255, 0, 0.975);
+}
+
+/* ================= FOOTER ================= */
+footer {    
+    background: rgb(0, 94, 255);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        font-size: 28px;
+    }
+
+    .sosmed-icon img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+    <div>
+        <header class="header">
+            <img src="15 Garut.jpeg" class="logo">
+            <h1 class="title">WEB PEMBELAJARAN</h1>
+            <nav class="navbar">
+                <a href="index.html" class="text-dark">Beranda</a>
+                <a href="profil_sekolah.html" class="text-dark">Profil Sekolah</a>
+                <a href="tujuan_web.html" class="text-dark">Tujuan Web</a>
+                <a href="profil_pembuat.html" class="text-dark">Profil Pembuat</a>
+                <a href="kelas_evaluasi.html" class="text-dark">Kelas & Evaluasi</a>
+                <a href="materi-kuis.html" class="text-dark">Materi & Kuis</a>
+                <a href="sosial-media.html" class="text-dark">Sosial Media</a>
+            </nav>
+        </header>
+
+        <!-- NAVIGATION -->
+
+    </div>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1>Sosial Media</h1>
+</section>
+
+<!-- ================= SOSIAL MEDIA ================= -->
+<section class="sosmed-section">
+    <h2>Ikuti Kami</h2>
+
+    <div class="sosmed-container">
+
+        <a href="https://www.instagram.com/sman15garut.official?igsh=bWFiMjBqN2ppb3E1"
+           target="_blank" class="sosmed-icon">
+            <img src="instagram logo.jpg" alt="Instagram">
+        </a>
+
+        <a href="https://youtube.com/@sman15garutofficial99?si=HgxnmKSBUpG5Fnls"
+           target="_blank" class="sosmed-icon">
+            <img src="yt logo.jpg" alt="YouTube">
+        </a>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2025 Web Pembelajaran PAI & Budi Pekerti SMAN 15 Garut</p>
+</footer>
+
+</body>
+</html>

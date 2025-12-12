@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi & Kuis</title>
+
+<style>
+/* ================= RESET ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* ================= HEADER ================= */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f2f2f2;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+.navbar a {
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #005c99;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ================= HERO ================= */
+.hero {
+    position: relative;
+    background: url('SMAN15.jpeg') center/cover no-repeat; /* Ganti sesuai nama file */
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero h1 {
+    position: relative;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.hero h1:hover {
+    transform: scale(1.1);
+    color: #00eaff;
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+/* ================= CONTENT ================= */
+.content {
+    padding: 30px 20px;
+}
+
+.content h2 {
+    font-size: 26px;
+    text-align: center;
+    color: #0c3b8e;
+}
+
+.content p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* ================= CARD ================= */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: 0.3s;
+    text-decoration: none;
+    color: black;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgb(3, 116, 255);
+}
+
+.card h3 {
+    background: #0c3b8e;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+}
+
+.card h4 {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #444;
+    font-weight: bold;
+}
+
+.card ul {
+    text-align: left;
+    margin: 5px 0;
+}
+
+/* ================= BUTTON KUIS ================= */
+.btn-kuis {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #0c3b8e;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn-kuis:hover {
+    background: #072a63;
+    transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #0c3b8e;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <img src="15 Garut.jpeg" class="logo">
+    <h1 class="title">WEB PEMBELAJARAN</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Beranda</a>
+        <a href="profil_sekolah.html">Profil Sekolah</a>
+        <a href="tujuan_web.html">Tujuan Web</a>
+        <a href="profil_pembuat.html">Profil Pembuat</a>
+        <a href="kelas_evaluasi.html">Kelas & Evaluasi</a>
+        <a href="materi-kuis.html">Materi & Kuis</a>
+        <a href="sosial-media.html">Sosial Media</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <h1>Materi & Kuis</h1>
+</section>
+
+<!-- ================= DAFTAR MATERI ================= -->
+<section class="content">
+    <h2>Daftar Materi Tiap Kelas</h2>
+    <p>Silakan pilih kelas untuk melihat materi pembelajaran.</p>
+
+    <div class="card-container">
+
+        <a class="card" href="https://drive.google.com/file/d/1N8HB3fA6snRB4hPG34XL_czP4E7xGAMd/view">
+            <h3>KELAS X</h3>
+            <h4>Pendidikan Agama Islam dan Budi Pekerti</h4>
+            <ul>
+                <li>Akhlak & Mengontrol Diri</li>
+                <li>Berlomba Dalam Kebaikan</li>
+                <li>Sistem Ekonomi & Muamalah</li>
+            </ul>
+        </a>
+
+        <a class="card" href="https://drive.google.com/file/d/1FotYr-f7oDw5ktzDIvLeBj3usyt3JddE/view">
+            <h3>KELAS XI</h3>
+            <h4>Pendidikan Agama Islam dan Budi Pekerti</h4>
+            <ul>
+                <li>Berpikir Kritis & Bersyukur</li>
+                <li>Menjaga Perilaku</li>
+                <li>Dakwah & Akhlak Sosial</li>
+            </ul>
+        </a>
+
+        <a class="card" href="https://drive.google.com/file/d/1TidYB58hmlJ3GWg_Nysr34LTxgvmXH0N/view">
+            <h3>KELAS XII</h3>
+            <h4>Pendidikan Agama Islam dan Budi Pekerti</h4>
+            <ul>
+                <li>Sabar & Kuat</li>
+                <li>Memahami Dasar Akidah</li>
+                <li>Warisan Islam & Peradaban</li>
+            </ul>
+        </a>
+
+    </div>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section class="content">
+    <h2>Kuis Setiap Kelas</h2>
+    <p>Pilih kuis sesuai kelas kamu.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>KUIS KELAS X</h3>
+            <p>Klik untuk membuka kuis kelas X</p>
+            <a href="https://wordwall.net/resource/103246007/agama/kuis-pendidikan-agama-islam-kelas-x" target="_blank" class="btn-kuis">Buka Kuis</a>
+        </div>
+
+        <div class="card">
+            <h3>KUIS KELAS XI</h3>
+            <p>Klik untuk membuka kuis kelas XI</p>
+            <a href="https://wordwall.net/resource/103683717/agama/kuis-kelas-xi" target="_blank" class="btn-kuis">Buka Kuis</a>
+        </div>
+
+        <div class="card">
+            <h3>KUIS KELAS XII</h3>
+            <p>Klik untuk membuka kuis kelas XII</p>
+            <a href="https://wordwall.net/resource/103683687/pendidikan-agama/kuis-kelas-xii" target="_blank" class="btn-kuis">Buka Kuis</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Web Pembelajaran PAI & Budi Pekerti SMAN 15 Garut</p>
+</footer>
+
+</body>
+</html>
